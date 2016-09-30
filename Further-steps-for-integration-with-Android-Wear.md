@@ -1,0 +1,1 @@
+Further steps for integration with Android Wear
